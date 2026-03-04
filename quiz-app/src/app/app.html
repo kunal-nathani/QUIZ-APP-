@@ -1,0 +1,43 @@
+<h1>Gettig the input</h1>
+<h2>{{username}}</h2>
+<input type = "text"
+#userNameField
+placeholder="username"
+(input) = getUsername($event)>
+<br><br>
+<button (click)= reset()>reset</button>
+<button (click)= getName(userNameField.value)>get</button>
+<br><br>
+<br><br>
+<h1>Toggle</h1>
+
+<button (click)= "show()">Show</button>
+<button (click)= "hide()">Hide</button>
+<button (click)= "toggle()">{{display?'Hide':'Show'}}</button>
+<input type = "text"  placeholder= "Change color" (input)= "changeColor($event)">
+@if(display){
+    @switch(color){
+      @case('green'){
+        <div style = " background-color : green;
+        height :200px;
+        width : 200px;"></div>
+      }
+      @case('red'){
+        <div style = " background-color : red;
+        height :200px;
+        width : 200px;"></div>
+      }
+      @case('blue'){
+        <div style = " background-color : blue;
+        height :200px;
+        width : 200px;"></div>
+      }
+      @default{
+        <div style = " background-color : white;
+        height :200px;
+        width : 200px;">no colour is selected</div>
+      }
+  }
+  }
+
+
