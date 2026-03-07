@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap');
+
+.game-container {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #14001f, #0a0a0a 70%);
+  font-family: 'Orbitron', sans-serif;
+  color: #00ffff;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* HEADER */
+.header h3 {
+  font-size: 28px;
+  color: #ff00ff;
+  text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+  margin-bottom: 5px;
+}
+
+.timer {
+  font-size: 18px;
+  color: #00ffff;
+  text-shadow: 0 0 8px #00ffff;
+  margin-bottom: 30px;
+}
+
+/* CARD */
+.card {
+  background: rgba(15, 15, 30, 0.85);
+  border: 2px solid #00ffff;
+  border-radius: 15px;
+  padding: 30px;
+  max-width: 600px;
+  margin: auto;
+  box-shadow:
+    0 0 20px #00ffff,
+    0 0 40px rgba(0, 255, 255, 0.4),
+    inset 0 0 20px rgba(0, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+/* QUESTION */
+.card h4 {
+  font-size: 20px;
+  margin-bottom: 25px;
+  color: #ffffff;
+  text-shadow: 0 0 6px #00ffff;
+}
+
+/* OPTION BUTTONS */
+.card button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  background: transparent;
+  border: 2px solid #ff00ff;
+  color: #ff00ff;
+  font-size: 16px;
+  font-family: 'Orbitron', sans-serif;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-shadow: 0 0 5px #ff00ff;
+  box-shadow: 0 0 10px rgba(255, 0, 255, 0.5);
+}
+
+/* Hover */
+.card button:hover {
+  background: #ff00ff;
+  color: #000;
+  box-shadow:
+    0 0 15px #ff00ff,
+    0 0 30px #ff00ff;
+  transform: scale(1.05);
+}
+
+/* Correct */
+.correct {
+  background: #00ff88 !important;
+  color: #000 !important;
+  border-color: #00ff88 !important;
+  box-shadow:
+    0 0 15px #00ff88,
+    0 0 30px #00ff88 !important;
+}
+
+/* Wrong */
+.wrong {
+  background: #ff0033 !important;
+  color: #000 !important;
+  border-color: #ff0033 !important;
+  box-shadow:
+    0 0 15px #ff0033,
+    0 0 30px #ff0033 !important;
+}
+
+/* NEXT BUTTON */
+.next-btn {
+  margin-top: 25px;
+  border: 2px solid #00ffff;
+  color: #00ffff;
+  box-shadow: 0 0 10px #00ffff;
+}
+
+.next-btn:hover {
+  background: #00ffff;
+  color: #000;
+  box-shadow: 0 0 20px #00ffff;
+}
+
+/* Click effect */
+.card button:active {
+  transform: scale(0.97);
+}

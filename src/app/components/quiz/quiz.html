@@ -1,0 +1,29 @@
+<div class="game-container">
+
+  <div class="header">
+    <h3>Score: {{ score }}</h3>
+    <p class="timer">Time: {{ timeLeft }}s</p>
+  </div>
+
+  <div class="card">
+    <h4>{{ questions[index]?.question }}</h4>
+
+    <button
+      *ngFor="let opt of questions[index]?.options; let i = index"
+      (click)="selectOption(i)"
+      [ngClass]="{
+        correct: showAnswer && i === questions[index]?.correctAnswer,
+        wrong: showAnswer && i === selected && i !== questions[index]?.correctAnswer
+      }">
+      {{ opt }}
+    </button>
+
+    <button
+      *ngIf="showAnswer"
+      class="next-btn"
+      (click)="next()">
+      Next
+    </button>
+  </div>
+
+</div>

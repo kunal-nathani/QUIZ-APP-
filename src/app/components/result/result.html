@@ -1,0 +1,25 @@
+<section class="cyber-container">
+
+  <div class="cyber-card">
+    <h2 class="title">SYSTEM RESULT</h2>
+    <p class="subtitle">MISSION COMPLETE 🎯</p>
+
+    <div class="score-circle">
+      {{ score() }}/{{ totalQuestions }}
+    </div>
+
+    <p class="message">{{ performanceMessage() }}</p>
+
+    <div class="progress">
+      <div class="progress-bar" [style.width.%]="percentage()"></div>
+    </div>
+
+    <p class="percentage">{{ percentage() }}%</p>
+
+    <div class="actions">
+      <button (click)="restart()">RESTART MISSION</button>
+    </div>
+
+  </div>
+
+</section>
