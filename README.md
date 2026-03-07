@@ -1,59 +1,91 @@
-# QuizApp
+# Cyberpunk Quiz App ⚡
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.1.3.
+A futuristic **Cyberpunk-themed Quiz Application** built using **Angular**.
+The application allows users to answer quiz questions in an interactive cyberpunk-style interface and view their performance at the end of the quiz.
 
-## Development server
+## 🚀 Features
 
-To start a local development server, run:
+* Dynamic quiz questions
+* Score calculation after quiz completion
+* Cyberpunk-themed UI with neon effects
+* Progress bar showing performance percentage
+* Restart quiz functionality
+* Random question support
+* Responsive design
 
-```bash
+## 🛠️ Tech Stack
+
+* **Angular**
+* **TypeScript**
+* **HTML**
+* **CSS**
+
+## 📂 Project Structure
+
+```
+src
+ ├── app
+ │   ├── components
+ │   │   ├── quiz
+ │   │   ├── result
+ │   ├── services
+ │   │   ├── quiz.service.ts
+ │   ├── models
+ │   │   ├── question.model.ts
+```
+
+## 🎮 How It Works
+
+1. The application loads quiz questions from the **QuizService**.
+2. Users answer questions one by one.
+3. The app calculates the **score and percentage**.
+4. A **cyberpunk result screen** displays the user's performance.
+5. Users can restart the quiz.
+
+## 📊 Example Result
+
+```
+Score: 7 / 10
+Performance: Elite Hacker
+Progress: 70%
+```
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```
+git clone https://github.com/your-username/cyberpunk-quiz-app.git
+```
+
+Install dependencies:
+
+```
+npm install
+```
+
+Run the project:
+
+```
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Open in browser:
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```
+http://localhost:4200
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## 📌 Future Improvements
 
-```bash
-ng generate --help
-```
+* Timer per question
+* Difficulty levels
+* Admin panel for managing questions
+* Backend integration with Spring Boot
+* Leaderboard system
 
-## Building
+## Vercel Link : https://quiz-app-tawny-ten-52.vercel.app/
 
-To build the project run:
+## 👨‍💻 Author
 
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Developed by **Krunal Nathani**
